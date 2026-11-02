@@ -1,11 +1,3 @@
-# Redgear A20 Control Center Wiki
-
-Welcome! **Redgear A20 Control Center** is a lightweight, open-source replacement for the official Redgear A20 mouse software. It ships as a single portable `.exe` (~109 KB) with no installer, no telemetry and no background bloat.
-
-**Latest release:** [v0.3.0](https://github.com/shivamvcx/A20-Driver/releases/tag/v0.3.0), which added Button Remapping and Keyboard Shortcuts.
-
----
-
 ## 🚧 Coming Next: v0.4.0 (The UI Refactor)
 
 v0.4.0 is a **complete redesign of the interface**. The hardware engine already works; this release is about making it look and feel like modern, premium peripheral software.
